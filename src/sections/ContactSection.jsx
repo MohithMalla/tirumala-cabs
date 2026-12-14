@@ -4,13 +4,13 @@ import {
   Mail,
   MapPin,
   Instagram,
-  MessageCircle,
   ExternalLink,
   Send,
   CheckCircle2,
   AlertCircle,
 } from 'lucide-react';
 import SectionHeader from '../components/SectionHeader';
+import WhatsAppIcon from '../components/WhatsAppIcon';
 import { BUSINESS_INFO } from '../data/business';
 import { buildQuickWhatsAppUrl } from '../utils/whatsapp';
 
@@ -162,7 +162,7 @@ export default function ContactSection() {
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-semibold text-sm transition-colors"
                 >
-                  <MessageCircle className="w-4 h-4" />
+                  <WhatsAppIcon className="w-4 h-4" />
                   <span>WhatsApp</span>
                 </a>
                 <a
@@ -233,7 +233,7 @@ export default function ContactSection() {
                       rel="noopener noreferrer"
                       className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-semibold text-sm"
                     >
-                      <MessageCircle className="w-4 h-4" />
+                      <WhatsAppIcon className="w-4 h-4" />
                       <span>Open WhatsApp Chat</span>
                     </a>
                     <button

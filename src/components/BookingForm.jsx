@@ -9,10 +9,10 @@ import {
   Phone,
   User,
   CheckCircle2,
-  MessageCircle,
   Copy,
   AlertCircle,
 } from 'lucide-react';
+import WhatsAppIcon from './WhatsAppIcon';
 import { VEHICLES } from '../data/vehicles';
 import { BUSINESS_INFO } from '../data/business';
 import {
@@ -133,7 +133,7 @@ export default function BookingForm({
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-semibold text-sm shadow-sm transition-colors"
           >
-            <MessageCircle className="w-4 h-4" />
+            <WhatsAppIcon className="w-4 h-4" />
             Open WhatsApp Enquiry
           </a>
           <button
@@ -383,7 +383,7 @@ export default function BookingForm({
           type="submit"
           className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl bg-gold-500 hover:bg-gold-400 text-navy-950 font-bold text-sm shadow-sm hover:shadow transition-all"
         >
-          <MessageCircle className="w-4 h-4" />
+          <WhatsAppIcon className="w-4 h-4" />
           <span>Submit Booking on WhatsApp</span>
         </button>
       </div>

@@ -1,7 +1,8 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Car, ClipboardList, MessageCircle, ArrowRight } from 'lucide-react';
+import { Car, ClipboardList, ArrowRight } from 'lucide-react';
 import SectionHeader from '../components/SectionHeader';
+import WhatsAppIcon from '../components/WhatsAppIcon';
 
 const STEPS = [
   {
@@ -20,7 +21,7 @@ const STEPS = [
   },
   {
     step: '03',
-    icon: MessageCircle,
+    icon: WhatsAppIcon,
     title: 'Confirm Your Booking Through WhatsApp or Phone',
     description:
       'Send your formatted enquiry directly to 8886707046 on WhatsApp or call us to lock in your vehicle and fare details.',

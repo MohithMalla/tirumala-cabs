@@ -1,7 +1,8 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { MapPin, ShieldCheck, Instagram, Star, MessageCircle, Phone } from 'lucide-react';
+import { MapPin, ShieldCheck, Instagram, Star, Phone } from 'lucide-react';
 import SectionHeader from '../components/SectionHeader';
+import WhatsAppIcon from '../components/WhatsAppIcon';
 import { VERIFIED_GOOGLE_REVIEWS } from '../data/reviews';
 import { BUSINESS_INFO } from '../data/business';
 import { buildQuickWhatsAppUrl } from '../utils/whatsapp';
@@ -86,7 +87,7 @@ export default function ReviewsSection() {
                   rel="noopener noreferrer"
                   className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-gold-500 hover:bg-gold-400 text-navy-950 font-bold text-sm shadow-md transition-colors"
                 >
-                  <MessageCircle className="w-4 h-4" />
+                  <WhatsAppIcon className="w-4 h-4" />
                   <span>Chat on WhatsApp</span>
                 </a>
                 <a

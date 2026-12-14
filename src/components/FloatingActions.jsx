@@ -1,7 +1,8 @@
 import React from 'react';
-import { MessageCircle, Phone } from 'lucide-react';
+import { Phone } from 'lucide-react';
 import { BUSINESS_INFO } from '../data/business';
 import { buildQuickWhatsAppUrl } from '../utils/whatsapp';
+import WhatsAppIcon from './WhatsAppIcon';
 
 export default function FloatingActions() {
   return (
@@ -12,9 +13,9 @@ export default function FloatingActions() {
         target="_blank"
         rel="noopener noreferrer"
         aria-label="Chat on WhatsApp with TIRUMALA TIRUPATI CABS"
-        className="fixed bottom-5 right-5 z-40 inline-flex items-center gap-2.5 px-4 py-3 rounded-full bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm shadow-xl hover:shadow-2xl transition-all"
+        className="fixed bottom-5 right-5 z-40 inline-flex items-center gap-2.5 px-4 py-3 rounded-full bg-[#16a34a] hover:bg-[#15803d] text-white font-bold text-sm shadow-xl hover:shadow-2xl transition-all"
       >
-        <MessageCircle className="w-5 h-5" />
+        <WhatsAppIcon className="w-5 h-5" />
         <span className="hidden sm:inline">WhatsApp Booking</span>
       </a>
 
