@@ -30,56 +30,49 @@ export default function HeroSection({ onOpenBooking }) {
   return (
     <section id="home" className="relative bg-navy-950">
       {/* Cinematic Background */}
-      <div className="relative md:min-h-[500px] lg:min-h-[600px] flex flex-col justify-center overflow-hidden">
-        {/* Tablet & Desktop Full-Bleed Background */}
-        <div className="hidden md:block absolute inset-0">
-          <img
-            src="/images/hero-tirumala-deities.jpg"
-            alt="Sri Venkateswara Swamy with Sridevi and Bhudevi in Tirumala hills"
-            className="w-full h-full object-cover object-center"
-          />
-          {/* Gradient scrims to keep text crisp while showcasing all 3 deities */}
-          <div className="absolute inset-0 bg-gradient-to-r from-navy-950/85 via-navy-950/45 to-navy-950/15" />
-          <div className="absolute inset-0 bg-gradient-to-t from-navy-950/75 via-transparent to-navy-950/20" />
-        </div>
+      <div className="relative min-h-[700px] sm:min-h-[780px] md:min-h-[520px] lg:min-h-[600px] flex flex-col justify-between md:justify-center overflow-hidden">
+        {/* Mobile Full-Bleed Portrait Background (no dark overlay filter) */}
+        <img
+          src="/images/hero-tirumala-deities-mobile.jpg"
+          alt="Sri Venkateswara Swamy with Sridevi and Bhudevi in Tirumala hills"
+          className="md:hidden absolute inset-0 w-full h-full object-cover object-center"
+        />
 
-        {/* Mobile Framed Banner: ensures all 3 deities are clearly visible with clean side spacing */}
-        <div className="md:hidden px-4 sm:px-6 pt-4">
-          <div className="relative rounded-2xl overflow-hidden border border-gold-400/25 shadow-2xl bg-navy-900 ring-1 ring-inset ring-white/10">
-            <img
-              src="/images/hero-tirumala-deities.jpg"
-              alt="Sri Venkateswara Swamy with Sridevi and Bhudevi in Tirumala hills"
-              className="w-full aspect-[16/9] object-cover object-center block"
-            />
-            <div className="absolute inset-0 bg-gradient-to-t from-navy-950/45 via-transparent to-transparent pointer-events-none" />
-          </div>
-        </div>
+        {/* Tablet & Desktop Full-Bleed Background (no dark overlay filter) */}
+        <img
+          src="/images/hero-tirumala-deities.jpg"
+          alt="Sri Venkateswara Swamy with Sridevi and Bhudevi in Tirumala hills"
+          className="hidden md:block absolute inset-0 w-full h-full object-cover object-center"
+        />
 
-        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-6 pb-16 sm:pt-7 md:py-20 lg:py-24 w-full">
+        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-7 pb-14 sm:pt-9 sm:pb-16 md:py-20 lg:py-24 w-full">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.55 }}
-            className="max-w-xl lg:max-w-2xl"
+            className="md:max-w-xl lg:max-w-2xl flex flex-col items-center md:items-start text-center md:text-left"
           >
-            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-gold-500/20 border border-gold-400/35 text-gold-400 text-xs font-bold uppercase tracking-wider mb-5">
+            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-navy-950/35 border border-gold-400/50 text-gold-400 text-[11px] sm:text-xs font-bold uppercase tracking-wider mb-3.5 md:mb-5 backdrop-blur-sm">
               <span>Tirupati • Tirumala • South India Travel</span>
             </div>
 
-            <h1 className="font-display text-3xl sm:text-5xl lg:text-[54px] font-extrabold text-white tracking-tight leading-[1.12]">
+            <h1 className="font-display text-[26px] sm:text-4xl lg:text-[54px] font-extrabold text-white tracking-tight leading-[1.15] [text-shadow:0_2px_12px_rgba(6,17,36,0.75)]">
               Your Journey to Tirumala Begins with Comfort
             </h1>
 
-            <p className="mt-5 text-base sm:text-lg text-slate-200 leading-relaxed max-w-2xl">
+            <p className="mt-3 md:mt-5 text-sm sm:text-lg text-white/95 leading-relaxed max-w-md md:max-w-2xl [text-shadow:0_2px_10px_rgba(6,17,36,0.75)]">
               Reliable, Affordable &amp; Comfortable Cab Services for Tirupati, Tirumala Darshan and Outstation Travel.
             </p>
 
+            {/* Open vertical space on mobile so all 3 deities stay unobstructed in the center */}
+            <div className="h-44 sm:h-56 md:hidden" aria-hidden="true" />
+
             {/* Primary Hero CTAs */}
-            <div className="mt-8 flex flex-wrap items-center gap-3.5">
+            <div className="w-full md:w-auto mt-0 md:mt-8 flex flex-col items-start md:flex-row md:flex-wrap md:items-center gap-2.5 md:gap-3.5">
               <button
                 type="button"
                 onClick={() => onOpenBooking()}
-                className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-gold-500 hover:bg-gold-400 text-navy-950 font-bold text-sm sm:text-base shadow-lg hover:shadow-xl transition-all"
+                className="inline-flex items-center gap-2 px-6 py-3 md:py-3.5 rounded-xl bg-gold-500 hover:bg-gold-400 text-navy-950 font-bold text-sm sm:text-base shadow-lg hover:shadow-xl transition-all"
               >
                 <span>Book Your Cab</span>
                 <ArrowRight className="w-4 h-4" />
@@ -88,7 +81,7 @@ export default function HeroSection({ onOpenBooking }) {
               <button
                 type="button"
                 onClick={scrollToFleet}
-                className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-white/10 hover:bg-white/20 text-white border border-white/25 backdrop-blur-sm font-semibold text-sm sm:text-base transition-all"
+                className="inline-flex items-center gap-2 px-6 py-3 md:py-3.5 rounded-xl bg-navy-950/35 hover:bg-navy-950/50 text-white border border-white/40 backdrop-blur-sm font-semibold text-sm sm:text-base shadow-md transition-all"
               >
                 <span>Explore Our Fleet</span>
                 <ChevronDown className="w-4 h-4" />
@@ -96,7 +89,7 @@ export default function HeroSection({ onOpenBooking }) {
 
               <a
                 href={BUSINESS_INFO.telLink}
-                className="inline-flex items-center gap-2 px-5 py-3.5 rounded-xl bg-royal-600/90 hover:bg-royal-600 text-white font-semibold text-sm sm:text-base transition-all"
+                className="inline-flex items-center gap-2 px-5 py-3 md:py-3.5 rounded-xl bg-royal-600 hover:bg-royal-500 text-white font-semibold text-sm sm:text-base shadow-lg transition-all"
               >
                 <Phone className="w-4 h-4" />
                 <span>{BUSINESS_INFO.phoneDisplay}</span>
@@ -104,13 +97,13 @@ export default function HeroSection({ onOpenBooking }) {
             </div>
 
             {/* Trust Indicators */}
-            <div className="mt-10 grid grid-cols-2 sm:grid-cols-4 gap-3 max-w-2xl">
+            <div className="w-full mt-6 md:mt-10 grid grid-cols-2 sm:grid-cols-4 gap-2.5 sm:gap-3 max-w-2xl text-left">
               {TRUST_INDICATORS.map((item) => {
                 const Icon = item.icon;
                 return (
                   <div
                     key={item.label}
-                    className="flex items-center gap-2.5 px-3 py-2.5 rounded-xl bg-navy-900/75 border border-white/10 backdrop-blur-sm"
+                    className="flex items-center gap-2.5 px-3 py-2.5 rounded-xl bg-navy-900/80 border border-white/15 backdrop-blur-sm shadow-sm"
                   >
                     <Icon className="w-4 h-4 text-gold-400 shrink-0" />
                     <span className="text-xs font-medium text-slate-100 leading-tight">
