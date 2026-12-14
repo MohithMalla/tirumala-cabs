@@ -6,7 +6,6 @@ import {
   Award,
   CheckCircle2,
   ArrowRight,
-  ChevronDown,
   Phone,
 } from 'lucide-react';
 import BookingForm from '../components/BookingForm';
@@ -20,13 +19,6 @@ const TRUST_INDICATORS = [
 ];
 
 export default function HeroSection({ onOpenBooking }) {
-  const scrollToFleet = () => {
-    const fleetEl = document.getElementById('vehicles');
-    if (fleetEl) {
-      fleetEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
-    }
-  };
-
   return (
     <section id="home" className="relative bg-navy-950">
       {/* Cinematic Background */}
@@ -66,40 +58,31 @@ export default function HeroSection({ onOpenBooking }) {
               Reliable, Affordable &amp; Comfortable Cab Services for Tirupati, Tirumala Darshan and Outstation Travel.
             </p>
 
-            {/* Open vertical space on mobile & tablet so all 3 deities stay unobstructed in the center */}
-            <div className="h-36 sm:h-48 md:h-56 lg:hidden" aria-hidden="true" />
+            {/* Open vertical space on mobile & tablet so all 3 deities stay unobstructed above the buttons */}
+            <div className="h-60 min-[390px]:h-64 sm:h-72 md:h-80 lg:hidden" aria-hidden="true" />
 
-            {/* Primary Hero CTAs */}
-            <div className="w-full lg:w-auto mt-0 lg:mt-6 flex flex-col items-start lg:flex-row lg:flex-wrap lg:items-center gap-2.5 lg:gap-3">
+            {/* Primary Hero CTAs: Book Your Cab (left) and Call (right) side by side */}
+            <div className="w-full lg:w-auto mt-0 lg:mt-6 grid grid-cols-2 gap-2.5 sm:gap-3 lg:flex lg:flex-row lg:items-center lg:gap-3.5">
               <button
                 type="button"
                 onClick={() => onOpenBooking()}
-                className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-gold-500 hover:bg-gold-400 text-navy-950 font-bold text-sm sm:text-base shadow-lg hover:shadow-xl transition-all"
+                className="w-full lg:w-auto inline-flex items-center justify-center gap-1.5 sm:gap-2 px-3.5 sm:px-6 py-3 rounded-xl bg-gold-500 hover:bg-gold-400 text-navy-950 font-bold text-[13px] sm:text-base whitespace-nowrap shadow-lg hover:shadow-xl transition-all"
               >
                 <span>Book Your Cab</span>
-                <ArrowRight className="w-4 h-4" />
-              </button>
-
-              <button
-                type="button"
-                onClick={scrollToFleet}
-                className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-navy-950/40 hover:bg-navy-950/55 text-white border border-white/40 backdrop-blur-sm font-semibold text-sm sm:text-base shadow-md transition-all"
-              >
-                <span>Explore Our Fleet</span>
-                <ChevronDown className="w-4 h-4" />
+                <ArrowRight className="w-4 h-4 shrink-0" />
               </button>
 
               <a
                 href={BUSINESS_INFO.telLink}
-                className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-royal-600 hover:bg-royal-500 text-white font-semibold text-sm sm:text-base shadow-lg transition-all"
+                className="w-full lg:w-auto inline-flex items-center justify-center gap-1.5 sm:gap-2 px-3.5 sm:px-5 py-3 rounded-xl bg-royal-600 hover:bg-royal-500 text-white font-semibold text-[13px] sm:text-base whitespace-nowrap shadow-lg transition-all"
               >
-                <Phone className="w-4 h-4" />
+                <Phone className="w-4 h-4 shrink-0" />
                 <span>{BUSINESS_INFO.phoneDisplay}</span>
               </a>
             </div>
 
             {/* Trust Indicators (2x2 grid keeps desktop content cleanly on left hills without overlapping deities) */}
-            <div className="w-full mt-6 lg:mt-7 grid grid-cols-2 gap-2.5 sm:gap-3 max-w-md lg:max-w-[440px] xl:max-w-[470px] text-left">
+            <div className="w-full mt-4 lg:mt-7 grid grid-cols-2 gap-2.5 sm:gap-3 max-w-md lg:max-w-[440px] xl:max-w-[470px] text-left">
               {TRUST_INDICATORS.map((item) => {
                 const Icon = item.icon;
                 return (
