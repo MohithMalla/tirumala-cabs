@@ -30,22 +30,37 @@ export default function HeroSection({ onOpenBooking }) {
   return (
     <section id="home" className="relative bg-navy-950">
       {/* Cinematic Background */}
-      <div className="relative min-h-[560px] lg:min-h-[620px] flex items-center overflow-hidden">
-        <img
-          src="/images/hero-tirumala-ghat.jpg"
-          alt="Tirumala Sri Venkateswara Swamy Temple and sacred Tirumala hills"
-          className="absolute inset-0 w-full h-full object-cover object-center"
-        />
-        {/* Subtle navy gradient overlay to keep text readable while showcasing the hero image */}
-        <div className="absolute inset-0 bg-gradient-to-r from-navy-950/65 via-navy-900/30 to-transparent" />
-        <div className="absolute inset-0 bg-gradient-to-t from-navy-950/50 via-transparent to-transparent" />
+      <div className="relative md:min-h-[500px] lg:min-h-[600px] flex flex-col justify-center overflow-hidden">
+        {/* Tablet & Desktop Full-Bleed Background */}
+        <div className="hidden md:block absolute inset-0">
+          <img
+            src="/images/hero-tirumala-deities.jpg"
+            alt="Sri Venkateswara Swamy with Sridevi and Bhudevi in Tirumala hills"
+            className="w-full h-full object-cover object-center"
+          />
+          {/* Gradient scrims to keep text crisp while showcasing all 3 deities */}
+          <div className="absolute inset-0 bg-gradient-to-r from-navy-950/85 via-navy-950/45 to-navy-950/15" />
+          <div className="absolute inset-0 bg-gradient-to-t from-navy-950/75 via-transparent to-navy-950/20" />
+        </div>
 
-        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-20 lg:py-24 w-full">
+        {/* Mobile Framed Banner: ensures all 3 deities are clearly visible with clean side spacing */}
+        <div className="md:hidden px-4 sm:px-6 pt-4">
+          <div className="relative rounded-2xl overflow-hidden border border-gold-400/25 shadow-2xl bg-navy-900 ring-1 ring-inset ring-white/10">
+            <img
+              src="/images/hero-tirumala-deities.jpg"
+              alt="Sri Venkateswara Swamy with Sridevi and Bhudevi in Tirumala hills"
+              className="w-full aspect-[16/9] object-cover object-center block"
+            />
+            <div className="absolute inset-0 bg-gradient-to-t from-navy-950/45 via-transparent to-transparent pointer-events-none" />
+          </div>
+        </div>
+
+        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-6 pb-16 sm:pt-7 md:py-20 lg:py-24 w-full">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.55 }}
-            className="max-w-3xl"
+            className="max-w-xl lg:max-w-2xl"
           >
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-gold-500/20 border border-gold-400/35 text-gold-400 text-xs font-bold uppercase tracking-wider mb-5">
               <span>Tirupati • Tirumala • South India Travel</span>
