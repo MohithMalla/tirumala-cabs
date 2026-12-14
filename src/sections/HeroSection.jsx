@@ -42,7 +42,7 @@ export default function HeroSection({ onOpenBooking }) {
         <img
           src="/images/bg.png"
           alt="Sri Venkateswara Swamy with Sridevi and Bhudevi in Tirumala hills"
-          className="hidden lg:block absolute inset-0 w-full h-full object-cover object-[20%_25%] xl:object-[15%_25%]"
+          className="hidden lg:block absolute inset-0 w-full h-full object-cover object-[15%_25%] xl:object-[10%_25%]"
         />
 
         <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-7 pb-10 sm:pt-9 sm:pb-12 lg:py-14 w-full">
@@ -50,14 +50,16 @@ export default function HeroSection({ onOpenBooking }) {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.55 }}
-            className="lg:max-w-[460px] xl:max-w-[520px] flex flex-col items-center lg:items-start text-center lg:text-left"
+            className="lg:max-w-[460px] xl:max-w-[530px] flex flex-col items-center lg:items-start text-center lg:text-left"
           >
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-navy-950/40 border border-gold-400/50 text-gold-400 text-[11px] sm:text-xs font-bold uppercase tracking-wider mb-3.5 lg:mb-4 backdrop-blur-sm">
               <span>Tirupati • Tirumala • South India Travel</span>
             </div>
 
-            <h1 className="font-display text-[30px] sm:text-[40px] lg:text-[42px] xl:text-[50px] font-extrabold text-white tracking-tight leading-[1.32] sm:leading-[1.3] lg:leading-[1.28] [text-shadow:0_2px_12px_rgba(6,17,36,0.75)]">
-              Your Journey to Tirumala Begins with Comfort
+            <h1 className="font-display text-[22px] min-[360px]:text-[25px] min-[400px]:text-[27px] sm:text-[38px] lg:text-[34px] xl:text-[41px] font-extrabold text-white tracking-tight leading-[1.32] sm:leading-[1.3] lg:leading-[1.28] [text-shadow:0_2px_12px_rgba(6,17,36,0.75)]">
+              <span className="whitespace-nowrap">Your Journey to Tirumala</span>
+              <br />
+              <span className="whitespace-nowrap">Begins with Comfort</span>
             </h1>
 
             <p className="mt-4 lg:mt-5 text-sm sm:text-base lg:text-[17px] text-white/95 leading-relaxed max-w-md lg:max-w-lg [text-shadow:0_2px_10px_rgba(6,17,36,0.75)]">
