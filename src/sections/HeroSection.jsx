@@ -30,7 +30,7 @@ export default function HeroSection({ onOpenBooking }) {
   return (
     <section id="home" className="relative bg-navy-950">
       {/* Cinematic Background */}
-      <div className="relative min-h-[700px] sm:min-h-[780px] md:min-h-[520px] lg:min-h-[600px] flex flex-col justify-between md:justify-center overflow-hidden">
+      <div className="relative min-h-[calc(100svh-65px)] md:min-h-[calc(100svh-73px)] lg:min-h-[calc(100svh-101px)] flex flex-col justify-between md:justify-center overflow-hidden">
         {/* Mobile Full-Bleed Portrait Background (no dark overlay filter) */}
         <img
           src="/images/hero-tirumala-deities-mobile.jpg"
@@ -117,14 +117,14 @@ export default function HeroSection({ onOpenBooking }) {
         </div>
       </div>
 
-      {/* Compact Booking Enquiry Panel overlapping bottom of Hero */}
-      <div className="relative z-20 bg-surface-50 pb-12">
+      {/* Quick Cab Booking Enquiry Panel below full-viewport Hero */}
+      <div className="relative z-20 bg-surface-50 py-10 sm:py-12">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
             initial={{ opacity: 0, y: 18 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5, delay: 0.15 }}
-            className="-mt-10 sm:-mt-14 bg-white rounded-3xl shadow-card-hover border border-slate-200/90 p-5 sm:p-7"
+            className="bg-white rounded-3xl shadow-card-hover border border-slate-200/90 p-5 sm:p-7"
           >
             <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-5 pb-4 border-b border-slate-100">
               <div>
