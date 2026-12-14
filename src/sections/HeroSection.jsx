@@ -30,49 +30,49 @@ export default function HeroSection({ onOpenBooking }) {
   return (
     <section id="home" className="relative bg-navy-950">
       {/* Cinematic Background */}
-      <div className="relative min-h-[calc(100svh-65px)] md:min-h-[calc(100svh-73px)] lg:min-h-[calc(100svh-101px)] flex flex-col justify-between md:justify-center overflow-hidden">
-        {/* Mobile Full-Bleed Portrait Background (no dark overlay filter) */}
+      <div className="relative min-h-[calc(100svh-65px)] md:min-h-[calc(100svh-73px)] lg:min-h-[calc(100svh-101px)] flex flex-col justify-between lg:justify-center overflow-hidden">
+        {/* Mobile & Tablet Portrait Background (no dark overlay filter) */}
         <img
           src="/images/hero-tirumala-deities-mobile.jpg"
           alt="Sri Venkateswara Swamy with Sridevi and Bhudevi in Tirumala hills"
-          className="md:hidden absolute inset-0 w-full h-full object-cover object-center"
+          className="lg:hidden absolute inset-0 w-full h-full object-cover object-center"
         />
 
-        {/* Tablet & Desktop Full-Bleed Background (no dark overlay filter) */}
+        {/* Desktop Widescreen Background: 3 deities on right, open Tirumala hills on left */}
         <img
           src="/images/hero-tirumala-deities.jpg"
           alt="Sri Venkateswara Swamy with Sridevi and Bhudevi in Tirumala hills"
-          className="hidden md:block absolute inset-0 w-full h-full object-cover object-center"
+          className="hidden lg:block absolute inset-0 w-full h-full object-cover object-[100%_25%] xl:object-[center_25%]"
         />
 
-        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-7 pb-14 sm:pt-9 sm:pb-16 md:py-20 lg:py-24 w-full">
+        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-7 pb-10 sm:pt-9 sm:pb-12 lg:py-14 w-full">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.55 }}
-            className="md:max-w-xl lg:max-w-2xl flex flex-col items-center md:items-start text-center md:text-left"
+            className="lg:max-w-[440px] xl:max-w-[500px] flex flex-col items-center lg:items-start text-center lg:text-left"
           >
-            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-navy-950/35 border border-gold-400/50 text-gold-400 text-[11px] sm:text-xs font-bold uppercase tracking-wider mb-3.5 md:mb-5 backdrop-blur-sm">
+            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-navy-950/40 border border-gold-400/50 text-gold-400 text-[11px] sm:text-xs font-bold uppercase tracking-wider mb-3.5 lg:mb-4 backdrop-blur-sm">
               <span>Tirupati • Tirumala • South India Travel</span>
             </div>
 
-            <h1 className="font-display text-[26px] sm:text-4xl lg:text-[54px] font-extrabold text-white tracking-tight leading-[1.15] [text-shadow:0_2px_12px_rgba(6,17,36,0.75)]">
+            <h1 className="font-display text-[26px] sm:text-4xl lg:text-[38px] xl:text-[46px] font-extrabold text-white tracking-tight leading-[1.14] [text-shadow:0_2px_12px_rgba(6,17,36,0.75)]">
               Your Journey to Tirumala Begins with Comfort
             </h1>
 
-            <p className="mt-3 md:mt-5 text-sm sm:text-lg text-white/95 leading-relaxed max-w-md md:max-w-2xl [text-shadow:0_2px_10px_rgba(6,17,36,0.75)]">
+            <p className="mt-3 lg:mt-4 text-sm sm:text-base lg:text-[17px] text-white/95 leading-relaxed max-w-md lg:max-w-lg [text-shadow:0_2px_10px_rgba(6,17,36,0.75)]">
               Reliable, Affordable &amp; Comfortable Cab Services for Tirupati, Tirumala Darshan and Outstation Travel.
             </p>
 
-            {/* Open vertical space on mobile so all 3 deities stay unobstructed in the center */}
-            <div className="h-44 sm:h-56 md:hidden" aria-hidden="true" />
+            {/* Open vertical space on mobile & tablet so all 3 deities stay unobstructed in the center */}
+            <div className="h-44 sm:h-56 md:h-64 lg:hidden" aria-hidden="true" />
 
             {/* Primary Hero CTAs */}
-            <div className="w-full md:w-auto mt-0 md:mt-8 flex flex-col items-start md:flex-row md:flex-wrap md:items-center gap-2.5 md:gap-3.5">
+            <div className="w-full lg:w-auto mt-0 lg:mt-6 flex flex-col items-start lg:flex-row lg:flex-wrap lg:items-center gap-2.5 lg:gap-3">
               <button
                 type="button"
                 onClick={() => onOpenBooking()}
-                className="inline-flex items-center gap-2 px-6 py-3 md:py-3.5 rounded-xl bg-gold-500 hover:bg-gold-400 text-navy-950 font-bold text-sm sm:text-base shadow-lg hover:shadow-xl transition-all"
+                className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-gold-500 hover:bg-gold-400 text-navy-950 font-bold text-sm sm:text-base shadow-lg hover:shadow-xl transition-all"
               >
                 <span>Book Your Cab</span>
                 <ArrowRight className="w-4 h-4" />
@@ -81,7 +81,7 @@ export default function HeroSection({ onOpenBooking }) {
               <button
                 type="button"
                 onClick={scrollToFleet}
-                className="inline-flex items-center gap-2 px-6 py-3 md:py-3.5 rounded-xl bg-navy-950/35 hover:bg-navy-950/50 text-white border border-white/40 backdrop-blur-sm font-semibold text-sm sm:text-base shadow-md transition-all"
+                className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-navy-950/40 hover:bg-navy-950/55 text-white border border-white/40 backdrop-blur-sm font-semibold text-sm sm:text-base shadow-md transition-all"
               >
                 <span>Explore Our Fleet</span>
                 <ChevronDown className="w-4 h-4" />
@@ -89,15 +89,15 @@ export default function HeroSection({ onOpenBooking }) {
 
               <a
                 href={BUSINESS_INFO.telLink}
-                className="inline-flex items-center gap-2 px-5 py-3 md:py-3.5 rounded-xl bg-royal-600 hover:bg-royal-500 text-white font-semibold text-sm sm:text-base shadow-lg transition-all"
+                className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-royal-600 hover:bg-royal-500 text-white font-semibold text-sm sm:text-base shadow-lg transition-all"
               >
                 <Phone className="w-4 h-4" />
                 <span>{BUSINESS_INFO.phoneDisplay}</span>
               </a>
             </div>
 
-            {/* Trust Indicators */}
-            <div className="w-full mt-6 md:mt-10 grid grid-cols-2 sm:grid-cols-4 gap-2.5 sm:gap-3 max-w-2xl text-left">
+            {/* Trust Indicators (2x2 grid keeps desktop content cleanly on left hills without overlapping deities) */}
+            <div className="w-full mt-6 lg:mt-7 grid grid-cols-2 gap-2.5 sm:gap-3 max-w-md lg:max-w-[440px] xl:max-w-[470px] text-left">
               {TRUST_INDICATORS.map((item) => {
                 const Icon = item.icon;
                 return (
