@@ -37,14 +37,14 @@ export default function HeroSection({ onOpenBooking }) {
           className="hidden lg:block absolute inset-0 w-full h-full object-cover object-[15%_25%] xl:object-[10%_25%]"
         />
 
-        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-7 pb-10 sm:pt-9 sm:pb-12 lg:py-14 w-full">
+        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-5 pb-8 sm:pt-7 sm:pb-10 lg:py-14 w-full">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.55 }}
             className="lg:max-w-[460px] xl:max-w-[530px] flex flex-col items-center lg:items-start text-center lg:text-left"
           >
-            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-navy-950/40 border border-gold-400/50 text-gold-400 text-[11px] sm:text-xs font-bold uppercase tracking-wider mb-3.5 lg:mb-4 backdrop-blur-sm">
+            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-navy-950/40 border border-gold-400/50 text-gold-400 text-[11px] sm:text-xs font-bold uppercase tracking-wider mb-3 lg:mb-4 backdrop-blur-sm">
               <span>Tirupati • Tirumala • South India Travel</span>
             </div>
 
@@ -54,19 +54,19 @@ export default function HeroSection({ onOpenBooking }) {
               <span className="whitespace-nowrap">Begins with Comfort</span>
             </h1>
 
-            <p className="mt-4 lg:mt-5 text-sm sm:text-base lg:text-[17px] text-white/95 leading-relaxed max-w-md lg:max-w-lg [text-shadow:0_2px_10px_rgba(6,17,36,0.75)]">
+            <p className="mt-3.5 lg:mt-5 text-sm sm:text-base lg:text-[17px] text-white/95 leading-relaxed max-w-md lg:max-w-lg [text-shadow:0_2px_10px_rgba(6,17,36,0.75)]">
               Reliable, Affordable &amp; Comfortable Cab Services for Tirupati, Tirumala Darshan and Outstation Travel.
             </p>
 
-            {/* Open vertical space on mobile & tablet so all 3 deities stay unobstructed above the buttons */}
-            <div className="h-60 min-[390px]:h-64 sm:h-72 md:h-80 lg:hidden" aria-hidden="true" />
+            {/* Open vertical space on mobile & tablet so all 3 deities stay fully visible above the buttons */}
+            <div className="h-[296px] min-[390px]:h-[312px] sm:h-[340px] md:h-[370px] lg:hidden" aria-hidden="true" />
 
-            {/* Primary Hero CTAs: Book Your Cab (left) and Call (right) side by side */}
-            <div className="w-full lg:w-auto mt-0 lg:mt-6 grid grid-cols-2 gap-2.5 sm:gap-3 lg:flex lg:flex-row lg:items-center lg:gap-3.5">
+            {/* Primary Hero CTAs: matched 2-column width with trust cards below */}
+            <div className="w-full max-w-md lg:max-w-[420px] xl:max-w-[440px] mt-0 lg:mt-6 grid grid-cols-2 gap-2.5 sm:gap-3">
               <button
                 type="button"
                 onClick={() => onOpenBooking()}
-                className="w-full lg:w-auto inline-flex items-center justify-center gap-1.5 sm:gap-2 px-3.5 sm:px-6 py-3 rounded-xl bg-gold-500 hover:bg-gold-400 text-navy-950 font-bold text-[13px] sm:text-base whitespace-nowrap shadow-lg hover:shadow-xl transition-all"
+                className="w-full inline-flex items-center justify-center gap-1.5 sm:gap-2 px-3.5 sm:px-5 py-3 rounded-xl bg-gold-500 hover:bg-gold-400 text-navy-950 font-bold text-[13px] sm:text-base whitespace-nowrap shadow-lg hover:shadow-xl transition-all"
               >
                 <span>Book Your Cab</span>
                 <ArrowRight className="w-4 h-4 shrink-0" />
@@ -74,15 +74,15 @@ export default function HeroSection({ onOpenBooking }) {
 
               <a
                 href={BUSINESS_INFO.telLink}
-                className="w-full lg:w-auto inline-flex items-center justify-center gap-1.5 sm:gap-2 px-3.5 sm:px-5 py-3 rounded-xl bg-royal-600 hover:bg-royal-500 text-white font-semibold text-[13px] sm:text-base whitespace-nowrap shadow-lg transition-all"
+                className="w-full inline-flex items-center justify-center gap-1.5 sm:gap-2 px-3.5 sm:px-5 py-3 rounded-xl bg-royal-600 hover:bg-royal-500 text-white font-semibold text-[13px] sm:text-base whitespace-nowrap shadow-lg transition-all"
               >
                 <Phone className="w-4 h-4 shrink-0" />
                 <span>{BUSINESS_INFO.phoneDisplay}</span>
               </a>
             </div>
 
-            {/* Trust Indicators (2x2 grid keeps desktop content cleanly on left hills without overlapping deities) */}
-            <div className="w-full mt-4 lg:mt-7 grid grid-cols-2 gap-2.5 sm:gap-3 max-w-md lg:max-w-[440px] xl:max-w-[470px] text-left">
+            {/* Trust Indicators (exact same 2-column width as CTA buttons above) */}
+            <div className="w-full max-w-md lg:max-w-[420px] xl:max-w-[440px] mt-3.5 sm:mt-4 lg:mt-4 grid grid-cols-2 gap-2.5 sm:gap-3 text-left">
               {TRUST_INDICATORS.map((item) => {
                 const Icon = item.icon;
                 return (
