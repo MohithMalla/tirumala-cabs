@@ -31,7 +31,7 @@ export default function SectionHeader({
         </span>
       )}
       <h2
-        className={`font-display text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight leading-[1.3] ${
+        className={`font-display text-[28px] sm:text-4xl lg:text-[42px] font-extrabold tracking-tight leading-[1.3] ${
           dark ? 'text-white' : 'text-navy-900'
         }`}
       >

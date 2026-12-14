@@ -38,11 +38,11 @@ export default function HeroSection({ onOpenBooking }) {
           className="lg:hidden absolute inset-0 w-full h-full object-cover object-center"
         />
 
-        {/* Desktop Widescreen Background: 3 deities on right, open Tirumala hills on left */}
+        {/* Desktop Widescreen Background: bg.png with 3 deities and open Tirumala hills on left */}
         <img
-          src="/images/hero-tirumala-deities.jpg"
+          src="/images/bg.png"
           alt="Sri Venkateswara Swamy with Sridevi and Bhudevi in Tirumala hills"
-          className="hidden lg:block absolute inset-0 w-full h-full object-cover object-[100%_25%] xl:object-[center_25%]"
+          className="hidden lg:block absolute inset-0 w-full h-full object-cover object-[20%_25%] xl:object-[15%_25%]"
         />
 
         <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-7 pb-10 sm:pt-9 sm:pb-12 lg:py-14 w-full">
@@ -50,13 +50,13 @@ export default function HeroSection({ onOpenBooking }) {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.55 }}
-            className="lg:max-w-[440px] xl:max-w-[500px] flex flex-col items-center lg:items-start text-center lg:text-left"
+            className="lg:max-w-[460px] xl:max-w-[520px] flex flex-col items-center lg:items-start text-center lg:text-left"
           >
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-navy-950/40 border border-gold-400/50 text-gold-400 text-[11px] sm:text-xs font-bold uppercase tracking-wider mb-3.5 lg:mb-4 backdrop-blur-sm">
               <span>Tirupati • Tirumala • South India Travel</span>
             </div>
 
-            <h1 className="font-display text-[26px] sm:text-4xl lg:text-[38px] xl:text-[46px] font-extrabold text-white tracking-tight leading-[1.35] sm:leading-[1.32] lg:leading-[1.3] [text-shadow:0_2px_12px_rgba(6,17,36,0.75)]">
+            <h1 className="font-display text-[30px] sm:text-[40px] lg:text-[42px] xl:text-[50px] font-extrabold text-white tracking-tight leading-[1.32] sm:leading-[1.3] lg:leading-[1.28] [text-shadow:0_2px_12px_rgba(6,17,36,0.75)]">
               Your Journey to Tirumala Begins with Comfort
             </h1>
 
@@ -65,7 +65,7 @@ export default function HeroSection({ onOpenBooking }) {
             </p>
 
             {/* Open vertical space on mobile & tablet so all 3 deities stay unobstructed in the center */}
-            <div className="h-44 sm:h-56 md:h-64 lg:hidden" aria-hidden="true" />
+            <div className="h-36 sm:h-48 md:h-56 lg:hidden" aria-hidden="true" />
 
             {/* Primary Hero CTAs */}
             <div className="w-full lg:w-auto mt-0 lg:mt-6 flex flex-col items-start lg:flex-row lg:flex-wrap lg:items-center gap-2.5 lg:gap-3">

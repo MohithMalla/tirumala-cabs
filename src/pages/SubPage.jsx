@@ -66,7 +66,7 @@ export default function SubPage({ pageKey, onOpenBooking }) {
           </Link>
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-6">
             <div>
-              <h1 className="font-display text-3xl sm:text-4xl font-extrabold tracking-tight">
+              <h1 className="font-display text-3xl sm:text-4xl lg:text-[44px] font-extrabold tracking-tight leading-[1.28]">
                 {meta.heading}
               </h1>
               <p className="mt-2.5 text-sm sm:text-base text-slate-300 max-w-2xl">
