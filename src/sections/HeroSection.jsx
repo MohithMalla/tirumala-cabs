@@ -56,11 +56,11 @@ export default function HeroSection({ onOpenBooking }) {
               <span>Tirupati • Tirumala • South India Travel</span>
             </div>
 
-            <h1 className="font-display text-[26px] sm:text-4xl lg:text-[38px] xl:text-[46px] font-extrabold text-white tracking-tight leading-[1.14] [text-shadow:0_2px_12px_rgba(6,17,36,0.75)]">
+            <h1 className="font-display text-[26px] sm:text-4xl lg:text-[38px] xl:text-[46px] font-extrabold text-white tracking-tight leading-[1.35] sm:leading-[1.32] lg:leading-[1.3] [text-shadow:0_2px_12px_rgba(6,17,36,0.75)]">
               Your Journey to Tirumala Begins with Comfort
             </h1>
 
-            <p className="mt-3 lg:mt-4 text-sm sm:text-base lg:text-[17px] text-white/95 leading-relaxed max-w-md lg:max-w-lg [text-shadow:0_2px_10px_rgba(6,17,36,0.75)]">
+            <p className="mt-4 lg:mt-5 text-sm sm:text-base lg:text-[17px] text-white/95 leading-relaxed max-w-md lg:max-w-lg [text-shadow:0_2px_10px_rgba(6,17,36,0.75)]">
               Reliable, Affordable &amp; Comfortable Cab Services for Tirupati, Tirumala Darshan and Outstation Travel.
             </p>
 
